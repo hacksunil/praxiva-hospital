@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://praxivahealthcare.com/sitemap.xml
